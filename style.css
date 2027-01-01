@@ -1,5 +1,13 @@
 @import "tailwindcss";
+@import "@fontsource/selawik/latin-400.css";
+@import "@fontsource/selawik/latin-700.css";
 @custom-variant dark (&:where(.dark, .dark *));
+
+/* Selawik is Microsoft's open-source, metric-compatible stand-in for Segoe UI
+   (the system-ui font on Windows). Self-hosted so every OS renders the same. */
+@theme {
+    --font-sans: "Selawik", "Segoe UI", system-ui, sans-serif;
+}
 
 h1 {
     margin-bottom: 10px;

@@ -20,8 +20,9 @@
     "preview": "vite preview"
   },
   "devDependencies": {
+    "@fontsource/selawik": "^6.0.0",
     "@tailwindcss/vite": "^4.2.1",
-    "vite": "^7.0.0",
-    "tailwindcss": "^4.2.1"
+    "tailwindcss": "^4.2.1",
+    "vite": "^7.0.0"
   }
 }
